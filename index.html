@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Campus Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="sidebar">
+      <div class="brand">
+        <img src="https://picsum.photos/100/100?random=1" alt="Campus Logo"/>
+        <div><h1>Smart Campus</h1><p>AI Chat Assistant</p></div>
+      </div>
+      <div class="quick">
+        <div class="chip" data-q="Show today's schedule">📅 Schedule</div>
+        <div class="chip" data-q="Library timings">📚 Library</div>
+        <div class="chip" data-q="Dining menu">🍴 Dining</div>
+        <div class="chip" data-q="Campus facilities">🏟 Facilities</div>
+        <div class="chip" data-q="How to apply for leave">📝 Leave</div>
+      </div>
+      <div class="card">
+        <h3>Campus Gallery</h3>
+        <div class="gallery">
+          <img src="https://picsum.photos/200/150?random=2" alt="campus" />
+          <img src="https://picsum.photos/200/150?random=3" alt="campus" />
+          <img src="https://picsum.photos/200/150?random=4" alt="campus" />
+          <img src="https://picsum.photos/200/150?random=5" alt="campus" />
+        </div>
+      </div>
+    </div>
+    <div class="chat-area">
+      <div class="history" id="history"></div>
+      <div class="inputbar">
+        <input id="userInput" placeholder="Ask me anything about campus..." />
+        <button id="sendBtn" class="btn">Send</button>
+      </div>
+      <div class="suggestions" id="suggestions"></div>
+    </div>
+  </div>
+  <footer class="note">Smart Campus Assistant · <span class="kbd">Esc</span> to clear</footer>
+  <script src="script.js"></script>
+</body>
+</html>
